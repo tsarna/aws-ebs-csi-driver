@@ -345,6 +345,7 @@ controller:
   # - name: custom-dir
   #   mountPath: /mount/path
   # ---
+  hostNetwork: false
   # securityContext on the controller container (see sidecars for securityContext on sidecar containers)
   containerSecurityContext:
     seccompProfile:

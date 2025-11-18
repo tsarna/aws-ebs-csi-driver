@@ -248,6 +248,11 @@
           "description": "Set the level of verbosity of the logs",
           "default": 2
         },
+        "hostNetwork": {
+          "type": "boolean",
+          "description": "Run controller pods on the host network",
+          "default": false
+        },
         "securityContext": {
           "type": "object",
           "description": "SecurityContext on the controller pod"
